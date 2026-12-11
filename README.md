@@ -16,8 +16,7 @@ Insights`</b>`{=html}
 ## 📊 Animated Dashboard Preview
 
 
-![Myntra Dashboard Preview]<img width="421" height="239" alt="Screenshot 2026-12-11 153916" src="https://github.com/user-attachments/assets/f02abd43-831a-4d81-a773-52e403a7037e" />
-
+![Myntra Dashboard Preview]
 
 ## 📌 Project Overview
 
