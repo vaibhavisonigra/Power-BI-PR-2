@@ -26,7 +26,9 @@ Custom purple-themed Home Page background screenshot
 
 
 
+
 ![Uploading Screenshot 2026-12-11 154648.png…]()
+
 
 
 
