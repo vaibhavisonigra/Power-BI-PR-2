@@ -20,19 +20,25 @@ README.md
 
 Project documentation (this file)
 
-assets/home_page.png
+"C:\Users\user\Downloads\PR-2.pbix"
 
 Custom purple-themed Home Page background screenshot
 
-assets/sales_overview.png
+
+![Uploading WhatsApp Image 2026-12-11 at 4.36.16 AM.jpeg…]()
+
 
 Page 2 — Sales Overview dashboard screenshot
 
-assets/product_analysis.png
+
+<img width="421" height="239" alt="Screenshot 2026-12-11 153916" src="https://github.com/user-attachments/assets/fedd9c57-5e97-4954-90fe-b3e7b895b3dc" />
+
 
 Page 3 — Product Analysis dashboard screenshot
 
-assets/dashboard_walkthrough.gif
+
+<img width="424" height="239" alt="Screenshot 2026-12-11 154346" src="https://github.com/user-attachments/assets/235938fa-ff55-476c-8673-e3a9b269cec0" />
+
 
 Interactive walkthrough GIF of page navigation and filtering
 
