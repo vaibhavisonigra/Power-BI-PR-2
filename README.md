@@ -25,7 +25,9 @@ Project documentation (this file)
 Custom purple-themed Home Page background screenshot
 
 
-![Uploading WhatsApp Image 2026-12-11 at 4.36.16 AM.jpeg…]()
+
+![Uploading Screenshot 2026-12-11 154648.png…]()
+
 
 
 Page 2 — Sales Overview dashboard screenshot
