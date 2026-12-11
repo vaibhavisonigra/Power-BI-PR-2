@@ -15,7 +15,9 @@ Insights`</b>`{=html}
 
 ## 📊 Animated Dashboard Preview
 
-![Myntra Dashboard Preview](Myntra_Dashboard_Preview.gif)
+
+![Myntra Dashboard Preview]<img width="421" height="239" alt="Screenshot 2026-12-11 153916" src="https://github.com/user-attachments/assets/f02abd43-831a-4d81-a773-52e403a7037e" />
+
 
 ## 📌 Project Overview
 
@@ -59,7 +61,11 @@ insights to support data-driven business decisions.
 -   Orders by City Tier
 -   Interactive City Tier, Category, and Brand slicers
 
-![Sales Overview](Screenshots/Sales_Overview.png)
+
+
+![Sales Overview]<img width="421" height="239" alt="Screenshot 2026-12-11 153916" src="https://github.com/user-attachments/assets/d39f7694-2fb1-4277-8cb6-5c23252a3d76" />
+
+
 
 ### 2. Product Analysis
 
@@ -70,7 +76,9 @@ insights to support data-driven business decisions.
 -   Product details table
 -   Order Status Distribution
 
-![Product Analysis](Screenshots/Product_Analysis.png)
+
+![Product Analysis]<img width="424" height="239" alt="Screenshot 2026-12-11 154346" src="https://github.com/user-attachments/assets/a5253b7c-1d81-4648-9aa1-2cc09726d7cb" />
+
 
 ## ⚙️ Key Features
 
